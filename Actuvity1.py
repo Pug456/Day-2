@@ -1,0 +1,5 @@
+print('welcome to the world of programing')
+print('11')
+print('hello python /n')
+print('hello',5)
+print('welcome to', end= "*")
